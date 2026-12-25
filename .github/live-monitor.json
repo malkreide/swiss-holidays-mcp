@@ -1,0 +1,9 @@
+{
+  "workflow": "live-tests.yml",
+  "sources": [
+    "openholidaysapi.org",
+    "date.nager.at"
+  ],
+  "max_age_hours": 36,
+  "expected_cron": "0 4 * * *"
+}
